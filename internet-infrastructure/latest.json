@@ -1,14 +1,14 @@
 {
  "index": "Internet infrastructure",
  "slug": "internet-infrastructure",
- "as_of_month": "2026-10",
+ "as_of_month": "2026-11",
  "status": "published",
- "generated": "2026-11-14",
+ "generated": "2026-12-05",
  "method": {
   "multiples": "Trailing twelve months. EV = month-end price x basic shares outstanding + debt - cash and marketable securities (short and long term).",
-  "adj_ebitda": "Operating income + D&A + stock-based compensation; EV/adjusted EBITDA shown only where the adjusted margin is 10% or more.",
+  "adj_ebitda": "Operating income + D&A + stock-based compensation + goodwill impairment charges; EV/adjusted EBITDA shown only where the adjusted margin is 10% or more.",
   "rev_growth": "Trailing twelve months of revenue against the same period a year earlier, as reported (includes acquisitions).",
-  "revenue": "revenue_usd_m is trailing twelve-month revenue in $ millions from the quarter used for the latest month; revenue reported in another currency is converted at that month-end exchange rate.",
+  "revenue": "revenue_usd_m is trailing twelve-month revenue in $ millions from the quarter used for the latest month; revenue reported in another currency is converted at that month-end exchange rate. Revenue is as reported; revenue_basis names the pass-through costs included where they are a large part of it.",
   "filing_lag_days": 45,
   "aggregate": "Median of members. A company leaves the index in the month its acquisition is announced, because its share price then reflects the offer; the deal is shown at the price paid, marked pending until it closes.",
   "shares": "Basic shares outstanding; figures are slightly understated against fully diluted counts.",
@@ -284,106 +284,106 @@
    "month": "2022-11",
    "n": 14,
    "median_ev_rev": 2.29,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 19.8
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 17.8
   },
   {
    "month": "2022-12",
    "n": 14,
    "median_ev_rev": 2.13,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 17.7
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 16.5
   },
   {
    "month": "2023-01",
    "n": 14,
    "median_ev_rev": 2.6,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 19.8
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 18.1
   },
   {
    "month": "2023-02",
    "n": 14,
    "median_ev_rev": 2.91,
-   "n_ebitda": 5,
+   "n_ebitda": 7,
    "median_ev_adj_ebitda": 18.8
   },
   {
    "month": "2023-03",
    "n": 14,
    "median_ev_rev": 2.99,
-   "n_ebitda": 5,
+   "n_ebitda": 7,
    "median_ev_adj_ebitda": 20.3
   },
   {
    "month": "2023-04",
    "n": 14,
    "median_ev_rev": 2.61,
-   "n_ebitda": 5,
+   "n_ebitda": 7,
    "median_ev_adj_ebitda": 20
   },
   {
    "month": "2023-05",
    "n": 14,
    "median_ev_rev": 2.94,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 20.9
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 22.1
   },
   {
    "month": "2023-06",
    "n": 13,
    "median_ev_rev": 3.41,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 21.2
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 23.1
   },
   {
    "month": "2023-07",
    "n": 13,
    "median_ev_rev": 3.48,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 19.7
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 22.9
   },
   {
    "month": "2023-08",
    "n": 13,
    "median_ev_rev": 3.37,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 17.4
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 18.2
   },
   {
    "month": "2023-09",
    "n": 13,
    "median_ev_rev": 3.44,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 16
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 17.3
   },
   {
    "month": "2023-10",
    "n": 13,
    "median_ev_rev": 3.39,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 15.1
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 16.7
   },
   {
    "month": "2023-11",
    "n": 13,
    "median_ev_rev": 4.3,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 18.8
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 18.6
   },
   {
    "month": "2023-12",
    "n": 13,
    "median_ev_rev": 4.59,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 19.8
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 20.2
   },
   {
    "month": "2024-01",
    "n": 13,
    "median_ev_rev": 4.6,
-   "n_ebitda": 5,
-   "median_ev_adj_ebitda": 19.8
+   "n_ebitda": 6,
+   "median_ev_adj_ebitda": 19.7
   },
   {
    "month": "2024-02",
@@ -615,6 +615,13 @@
    "median_ev_rev": 3.77,
    "n_ebitda": 9,
    "median_ev_adj_ebitda": 21.2
+  },
+  {
+   "month": "2026-11",
+   "n": 11,
+   "median_ev_rev": 3.85,
+   "n_ebitda": 9,
+   "median_ev_adj_ebitda": 19.2
   }
  ],
  "subsegment_series": {
@@ -820,105 +827,105 @@
     "n": 7,
     "median_ev_rev": 4.97,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 17
+    "median_ev_adj_ebitda": 14.6
    },
    {
     "month": "2022-03",
     "n": 7,
     "median_ev_rev": 5.48,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 17
+    "median_ev_adj_ebitda": 14.6
    },
    {
     "month": "2022-04",
     "n": 7,
     "median_ev_rev": 4.98,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 16.2
+    "median_ev_adj_ebitda": 13.9
    },
    {
     "month": "2022-05",
     "n": 7,
     "median_ev_rev": 3.97,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 14.2
+    "median_ev_adj_ebitda": 12.3
    },
    {
     "month": "2022-06",
     "n": 7,
     "median_ev_rev": 3.51,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 12.9
+    "median_ev_adj_ebitda": 11.3
    },
    {
     "month": "2022-07",
     "n": 7,
     "median_ev_rev": 3.43,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 12.7
+    "median_ev_adj_ebitda": 11
    },
    {
     "month": "2022-08",
     "n": 7,
     "median_ev_rev": 3.81,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 10.1
+    "median_ev_adj_ebitda": 10
    },
    {
     "month": "2022-09",
     "n": 7,
     "median_ev_rev": 2.92,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 9.9
+    "median_ev_adj_ebitda": 9
    },
    {
     "month": "2022-10",
     "n": 7,
     "median_ev_rev": 2.84,
     "n_ebitda": 3,
-    "median_ev_adj_ebitda": 10.5
+    "median_ev_adj_ebitda": 9.8
    },
    {
     "month": "2022-11",
     "n": 7,
     "median_ev_rev": 2.85,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 15.4
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 10.6
    },
    {
     "month": "2022-12",
     "n": 7,
     "median_ev_rev": 2.41,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 13.6
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 9.5
    },
    {
     "month": "2023-01",
     "n": 7,
     "median_ev_rev": 3.06,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 14.9
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 10
    },
    {
     "month": "2023-02",
     "n": 7,
     "median_ev_rev": 3.38,
-    "n_ebitda": 3,
-    "median_ev_adj_ebitda": 20.3
+    "n_ebitda": 4,
+    "median_ev_adj_ebitda": 15.9
    },
    {
     "month": "2023-03",
     "n": 7,
     "median_ev_rev": 3.63,
-    "n_ebitda": 3,
-    "median_ev_adj_ebitda": 24.1
+    "n_ebitda": 4,
+    "median_ev_adj_ebitda": 17.6
    },
    {
     "month": "2023-04",
     "n": 7,
     "median_ev_rev": 3.79,
-    "n_ebitda": 3,
-    "median_ev_adj_ebitda": 20
+    "n_ebitda": 4,
+    "median_ev_adj_ebitda": 15.5
    },
    {
     "month": "2023-05",
@@ -1213,6 +1220,13 @@
     "median_ev_rev": 4.55,
     "n_ebitda": 5,
     "median_ev_adj_ebitda": 23
+   },
+   {
+    "month": "2026-11",
+    "n": 6,
+    "median_ev_rev": 3.88,
+    "n_ebitda": 5,
+    "median_ev_adj_ebitda": 19.2
    }
   ],
   "Web and communications": [
@@ -1500,85 +1514,85 @@
     "month": "2023-02",
     "n": 7,
     "median_ev_rev": 2.44,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 16.9
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 18.8
    },
    {
     "month": "2023-03",
     "n": 7,
     "median_ev_rev": 2.41,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 17.8
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 20.3
    },
    {
     "month": "2023-04",
     "n": 7,
     "median_ev_rev": 1.73,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 18.1
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 21.3
    },
    {
     "month": "2023-05",
     "n": 7,
     "median_ev_rev": 2.53,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 17.9
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 20.9
    },
    {
     "month": "2023-06",
     "n": 6,
     "median_ev_rev": 2.83,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 18.1
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 21.2
    },
    {
     "month": "2023-07",
     "n": 6,
     "median_ev_rev": 2.92,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 17.6
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 19.7
    },
    {
     "month": "2023-08",
     "n": 6,
     "median_ev_rev": 2.79,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 17
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 19.1
    },
    {
     "month": "2023-09",
     "n": 6,
     "median_ev_rev": 2.71,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 16.9
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 18.5
    },
    {
     "month": "2023-10",
     "n": 6,
     "median_ev_rev": 2.52,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 16.7
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 18.3
    },
    {
     "month": "2023-11",
     "n": 6,
     "median_ev_rev": 3.23,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 18.9
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 18.8
    },
    {
     "month": "2023-12",
     "n": 6,
     "median_ev_rev": 3.62,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 19.1
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 19.8
    },
    {
     "month": "2024-01",
     "n": 6,
     "median_ev_rev": 3.5,
-    "n_ebitda": 2,
-    "median_ev_adj_ebitda": 18.8
+    "n_ebitda": 3,
+    "median_ev_adj_ebitda": 19.6
    },
    {
     "month": "2024-02",
@@ -1810,6 +1824,13 @@
     "median_ev_rev": 3.43,
     "n_ebitda": 4,
     "median_ev_adj_ebitda": 19
+   },
+   {
+    "month": "2026-11",
+    "n": 5,
+    "median_ev_rev": 2.95,
+    "n_ebitda": 4,
+    "median_ev_adj_ebitda": 17.6
    }
   ]
  },
@@ -1817,38 +1838,38 @@
   "ev_rev": {
    "min": 2.07,
    "p10": 2.6,
-   "median": 3.87,
+   "median": 3.86,
    "p90": 5.23,
    "max": 5.85,
-   "current": 3.77,
-   "percentile": 48,
-   "points": 85
+   "current": 3.85,
+   "percentile": 50,
+   "points": 86
   },
   "ev_adj_ebitda": {
    "min": 13.8,
-   "p10": 16.08,
-   "median": 19.8,
-   "p90": 25.34,
+   "p10": 16.4,
+   "median": 19.7,
+   "p90": 25.3,
    "max": 29.4,
-   "current": 21.2,
-   "percentile": 69,
-   "points": 85
+   "current": 19.2,
+   "percentile": 48,
+   "points": 86
   }
  },
  "rule_of_40_fit": {
   "scope": "all indexes",
-  "month": "2026-10",
+  "month": "2026-11",
   "after": {
-   "a": 0.9652,
-   "b": 0.0111,
-   "r2": 0.075,
-   "n": 120
+   "a": 0.7061,
+   "b": 0.01579,
+   "r2": 0.1,
+   "n": 119
   },
   "adjusted": {
-   "a": 0.0968,
-   "b": 0.03199,
-   "r2": 0.422,
-   "n": 120
+   "a": -0.1741,
+   "b": 0.03527,
+   "r2": 0.398,
+   "n": 119
   }
  },
  "companies": [
@@ -1860,9 +1881,9 @@
    "status": "Member",
    "listed": "2019-09-13",
    "exit_month": null,
-   "revenue_usd_m": 2512,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 2733,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-11",
@@ -2535,28 +2556,36 @@
      "adj_margin": 0.151,
      "sbc_pct": 0.202,
      "rev_growth": 0.335
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 43.1,
+     "ev_adj_ebitda": 278.1,
+     "adj_margin": 0.155,
+     "sbc_pct": 0.207,
+     "rev_growth": 0.357
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 15.53,
-     "p10": 18.43,
-     "median": 28.33,
-     "p90": 57.35,
+     "p10": 18.45,
+     "median": 29.37,
+     "p90": 57.32,
      "max": 111.93,
-     "current": 39.23,
-     "percentile": 70,
-     "points": 84
+     "current": 43.1,
+     "percentile": 78,
+     "points": 85
     },
     "ev_adj_ebitda": {
      "min": 98.63,
-     "p10": 113.8,
-     "median": 157.48,
-     "p90": 208.46,
+     "p10": 113.95,
+     "median": 159.64,
+     "p90": 223.95,
      "max": 322.75,
-     "current": 260.42,
+     "current": 278.07,
      "percentile": 96,
-     "points": 45
+     "points": 46
     }
    }
   },
@@ -2568,9 +2597,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 4323,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 4390,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -3251,28 +3280,36 @@
      "adj_margin": 0.392,
      "sbc_pct": 0.118,
      "rev_growth": 0.059
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 3.85,
+     "ev_adj_ebitda": 10.1,
+     "adj_margin": 0.38,
+     "sbc_pct": 0.12,
+     "rev_growth": 0.062
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 3.27,
      "p10": 3.46,
-     "median": 4.6,
-     "p90": 5.56,
+     "median": 4.54,
+     "p90": 5.55,
      "max": 6.06,
-     "current": 3.77,
-     "percentile": 16,
-     "points": 85
+     "current": 3.85,
+     "percentile": 20,
+     "points": 86
     },
     "ev_adj_ebitda": {
      "min": 8.16,
-     "p10": 8.71,
-     "median": 11.1,
-     "p90": 13.3,
+     "p10": 8.72,
+     "median": 11.03,
+     "p90": 13.28,
      "max": 14.84,
-     "current": 9.62,
-     "percentile": 25,
-     "points": 85
+     "current": 10.14,
+     "percentile": 34,
+     "points": 86
     }
    }
   },
@@ -3284,9 +3321,9 @@
    "status": "Member",
    "listed": "2019-05-17",
    "exit_month": null,
-   "revenue_usd_m": 687,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 719,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -3967,28 +4004,36 @@
      "adj_margin": 0.175,
      "sbc_pct": 0.197,
      "rev_growth": 0.204
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 3.91,
+     "ev_adj_ebitda": 20.7,
+     "adj_margin": 0.189,
+     "sbc_pct": 0.191,
+     "rev_growth": 0.215
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 1.58,
      "p10": 1.97,
-     "median": 4.8,
-     "p90": 25.09,
+     "median": 4.75,
+     "p90": 24.98,
      "max": 43.95,
-     "current": 5.33,
-     "percentile": 58,
-     "points": 85
+     "current": 3.91,
+     "percentile": 38,
+     "points": 86
     },
     "ev_adj_ebitda": {
-     "min": 29.48,
-     "p10": 29.9,
-     "median": 33.81,
-     "p90": 51.72,
+     "min": 20.74,
+     "p10": 28.61,
+     "median": 32.14,
+     "p90": 50.97,
      "max": 57.78,
-     "current": 30.43,
-     "percentile": 33,
-     "points": 9
+     "current": 20.74,
+     "percentile": 10,
+     "points": 10
     }
    }
   },
@@ -4000,9 +4045,9 @@
    "status": "Member",
    "listed": "2021-03-24",
    "exit_month": null,
-   "revenue_usd_m": 1011,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 1103,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2021-05",
@@ -4531,28 +4576,36 @@
      "adj_margin": 0.412,
      "sbc_pct": 0.094,
      "rev_growth": 0.214
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 8.04,
+     "ev_adj_ebitda": 19.2,
+     "adj_margin": 0.418,
+     "sbc_pct": 0.101,
+     "rev_growth": 0.276
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 4.22,
-     "p10": 5.03,
-     "median": 6.55,
-     "p90": 16.13,
+     "p10": 5.04,
+     "median": 6.59,
+     "p90": 16.06,
      "max": 27.01,
-     "current": 9.46,
-     "percentile": 71,
-     "points": 66
+     "current": 8.04,
+     "percentile": 63,
+     "points": 67
     },
     "ev_adj_ebitda": {
      "min": 11.06,
-     "p10": 13.63,
-     "median": 20.43,
-     "p90": 45.37,
+     "p10": 13.7,
+     "median": 20.28,
+     "p90": 45.15,
      "max": 86.67,
-     "current": 22.95,
-     "percentile": 56,
-     "points": 66
+     "current": 19.23,
+     "percentile": 43,
+     "points": 67
     }
    }
   },
@@ -4564,9 +4617,9 @@
    "status": "Member",
    "listed": "2020-08-05",
    "exit_month": null,
-   "revenue_usd_m": 2702,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 2640,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2020-11",
@@ -4691,120 +4744,120 @@
     {
      "month": "2022-02",
      "ev_rev": 1.8,
-     "ev_adj_ebitda": 17,
-     "adj_margin": 0.106,
+     "ev_adj_ebitda": 14.6,
+     "adj_margin": 0.123,
      "sbc_pct": 0.025,
      "rev_growth": 0.112
     },
     {
      "month": "2022-03",
      "ev_rev": 1.8,
-     "ev_adj_ebitda": 17,
-     "adj_margin": 0.106,
+     "ev_adj_ebitda": 14.6,
+     "adj_margin": 0.123,
      "sbc_pct": 0.025,
      "rev_growth": 0.112
     },
     {
      "month": "2022-04",
      "ev_rev": 1.71,
-     "ev_adj_ebitda": 16.2,
-     "adj_margin": 0.106,
+     "ev_adj_ebitda": 13.9,
+     "adj_margin": 0.123,
      "sbc_pct": 0.025,
      "rev_growth": 0.112
     },
     {
      "month": "2022-05",
      "ev_rev": 1.64,
-     "ev_adj_ebitda": 14.2,
-     "adj_margin": 0.116,
+     "ev_adj_ebitda": 12.3,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.1
     },
     {
      "month": "2022-06",
      "ev_rev": 1.5,
-     "ev_adj_ebitda": 12.9,
-     "adj_margin": 0.116,
+     "ev_adj_ebitda": 11.3,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.1
     },
     {
      "month": "2022-07",
      "ev_rev": 1.47,
-     "ev_adj_ebitda": 12.7,
-     "adj_margin": 0.116,
+     "ev_adj_ebitda": 11,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.1
     },
     {
      "month": "2022-08",
      "ev_rev": 1.3,
-     "ev_adj_ebitda": 10.1,
-     "adj_margin": 0.128,
+     "ev_adj_ebitda": 8.9,
+     "adj_margin": 0.145,
      "sbc_pct": 0.025,
      "rev_growth": 0.077
     },
     {
      "month": "2022-09",
      "ev_rev": 1.27,
-     "ev_adj_ebitda": 9.9,
-     "adj_margin": 0.128,
+     "ev_adj_ebitda": 8.8,
+     "adj_margin": 0.145,
      "sbc_pct": 0.025,
      "rev_growth": 0.077
     },
     {
      "month": "2022-10",
      "ev_rev": 1.34,
-     "ev_adj_ebitda": 10.5,
-     "adj_margin": 0.128,
+     "ev_adj_ebitda": 9.3,
+     "adj_margin": 0.145,
      "sbc_pct": 0.025,
      "rev_growth": 0.077
     },
     {
      "month": "2022-11",
      "ev_rev": 1.32,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.014,
+     "ev_adj_ebitda": 9.9,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.056
     },
     {
      "month": "2022-12",
      "ev_rev": 1.19,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.014,
+     "ev_adj_ebitda": 8.9,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.056
     },
     {
      "month": "2023-01",
      "ev_rev": 1.19,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.014,
+     "ev_adj_ebitda": 8.9,
+     "adj_margin": 0.133,
      "sbc_pct": 0.025,
      "rev_growth": 0.056
     },
     {
      "month": "2023-02",
      "ev_rev": 1.15,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.071,
+     "ev_adj_ebitda": 11.5,
+     "adj_margin": 0.1,
      "sbc_pct": 0.022,
      "rev_growth": 0.037
     },
     {
      "month": "2023-03",
      "ev_rev": 1.12,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.071,
+     "ev_adj_ebitda": 11.2,
+     "adj_margin": 0.1,
      "sbc_pct": 0.022,
      "rev_growth": 0.037
     },
     {
      "month": "2023-04",
      "ev_rev": 1.09,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.071,
+     "ev_adj_ebitda": 10.9,
+     "adj_margin": 0.1,
      "sbc_pct": 0.022,
      "rev_growth": 0.037
     },
@@ -4812,7 +4865,7 @@
      "month": "2023-05",
      "ev_rev": 1.11,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.268,
+     "adj_margin": 0.079,
      "sbc_pct": 0.022,
      "rev_growth": 0.015
     },
@@ -4820,7 +4873,7 @@
      "month": "2023-06",
      "ev_rev": 1.19,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.268,
+     "adj_margin": 0.079,
      "sbc_pct": 0.022,
      "rev_growth": 0.015
     },
@@ -4828,7 +4881,7 @@
      "month": "2023-07",
      "ev_rev": 1.16,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.268,
+     "adj_margin": 0.079,
      "sbc_pct": 0.022,
      "rev_growth": 0.015
     },
@@ -4836,7 +4889,7 @@
      "month": "2023-08",
      "ev_rev": 1.16,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.294,
+     "adj_margin": 0.056,
      "sbc_pct": 0.021,
      "rev_growth": -0.003
     },
@@ -4844,7 +4897,7 @@
      "month": "2023-09",
      "ev_rev": 1.15,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.294,
+     "adj_margin": 0.056,
      "sbc_pct": 0.021,
      "rev_growth": -0.003
     },
@@ -4852,7 +4905,7 @@
      "month": "2023-10",
      "ev_rev": 1.07,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.294,
+     "adj_margin": 0.056,
      "sbc_pct": 0.021,
      "rev_growth": -0.003
     },
@@ -4860,7 +4913,7 @@
      "month": "2023-11",
      "ev_rev": 1.01,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.223,
+     "adj_margin": 0.054,
      "sbc_pct": 0.02,
      "rev_growth": -0.028
     },
@@ -4868,7 +4921,7 @@
      "month": "2023-12",
      "ev_rev": 1.06,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.223,
+     "adj_margin": 0.054,
      "sbc_pct": 0.02,
      "rev_growth": -0.028
     },
@@ -4876,7 +4929,7 @@
      "month": "2024-01",
      "ev_rev": 1.04,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.223,
+     "adj_margin": 0.054,
      "sbc_pct": 0.02,
      "rev_growth": -0.028
     },
@@ -4884,7 +4937,7 @@
      "month": "2024-02",
      "ev_rev": 1.06,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.157,
+     "adj_margin": 0.083,
      "sbc_pct": 0.022,
      "rev_growth": -0.053
     },
@@ -4892,7 +4945,7 @@
      "month": "2024-03",
      "ev_rev": 1.02,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.157,
+     "adj_margin": 0.083,
      "sbc_pct": 0.022,
      "rev_growth": -0.053
     },
@@ -4900,7 +4953,7 @@
      "month": "2024-04",
      "ev_rev": 1.03,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.157,
+     "adj_margin": 0.083,
      "sbc_pct": 0.022,
      "rev_growth": -0.053
     },
@@ -4908,7 +4961,7 @@
      "month": "2024-05",
      "ev_rev": 1.09,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.193,
+     "adj_margin": 0.063,
      "sbc_pct": 0.022,
      "rev_growth": -0.07
     },
@@ -4916,7 +4969,7 @@
      "month": "2024-06",
      "ev_rev": 1.17,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.193,
+     "adj_margin": 0.063,
      "sbc_pct": 0.022,
      "rev_growth": -0.07
     },
@@ -4924,7 +4977,7 @@
      "month": "2024-07",
      "ev_rev": 1.12,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.193,
+     "adj_margin": 0.063,
      "sbc_pct": 0.022,
      "rev_growth": -0.07
     },
@@ -4932,7 +4985,7 @@
      "month": "2024-08",
      "ev_rev": 1.13,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.202,
+     "adj_margin": 0.059,
      "sbc_pct": 0.022,
      "rev_growth": -0.082
     },
@@ -4940,7 +4993,7 @@
      "month": "2024-09",
      "ev_rev": 1.14,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.202,
+     "adj_margin": 0.059,
      "sbc_pct": 0.022,
      "rev_growth": -0.082
     },
@@ -4948,7 +5001,7 @@
      "month": "2024-10",
      "ev_rev": 1.14,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.202,
+     "adj_margin": 0.059,
      "sbc_pct": 0.022,
      "rev_growth": -0.082
     },
@@ -4956,7 +5009,7 @@
      "month": "2024-11",
      "ev_rev": 1.18,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.189,
+     "adj_margin": 0.069,
      "sbc_pct": 0.022,
      "rev_growth": -0.084
     },
@@ -4964,7 +5017,7 @@
      "month": "2024-12",
      "ev_rev": 1.14,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.189,
+     "adj_margin": 0.069,
      "sbc_pct": 0.022,
      "rev_growth": -0.084
     },
@@ -4972,7 +5025,7 @@
      "month": "2025-01",
      "ev_rev": 1.17,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.189,
+     "adj_margin": 0.069,
      "sbc_pct": 0.022,
      "rev_growth": -0.084
     },
@@ -4980,7 +5033,7 @@
      "month": "2025-02",
      "ev_rev": 1.16,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.201,
+     "adj_margin": 0.06,
      "sbc_pct": 0.023,
      "rev_growth": -0.074
     },
@@ -4988,7 +5041,7 @@
      "month": "2025-03",
      "ev_rev": 1.11,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.201,
+     "adj_margin": 0.06,
      "sbc_pct": 0.023,
      "rev_growth": -0.074
     },
@@ -4996,7 +5049,7 @@
      "month": "2025-04",
      "ev_rev": 1.08,
      "ev_adj_ebitda": null,
-     "adj_margin": -0.201,
+     "adj_margin": 0.06,
      "sbc_pct": 0.023,
      "rev_growth": -0.074
     },
@@ -5004,7 +5057,7 @@
      "month": "2025-05",
      "ev_rev": 1.08,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.023,
+     "adj_margin": 0.075,
      "sbc_pct": 0.023,
      "rev_growth": -0.061
     },
@@ -5012,7 +5065,7 @@
      "month": "2025-06",
      "ev_rev": 1.09,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.023,
+     "adj_margin": 0.075,
      "sbc_pct": 0.023,
      "rev_growth": -0.061
     },
@@ -5020,7 +5073,7 @@
      "month": "2025-07",
      "ev_rev": 1.09,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.023,
+     "adj_margin": 0.075,
      "sbc_pct": 0.023,
      "rev_growth": -0.061
     },
@@ -5028,7 +5081,7 @@
      "month": "2025-08",
      "ev_rev": 1.11,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.031,
+     "adj_margin": 0.083,
      "sbc_pct": 0.02,
      "rev_growth": -0.048
     },
@@ -5036,7 +5089,7 @@
      "month": "2025-09",
      "ev_rev": 1.13,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.031,
+     "adj_margin": 0.083,
      "sbc_pct": 0.02,
      "rev_growth": -0.048
     },
@@ -5044,7 +5097,7 @@
      "month": "2025-10",
      "ev_rev": 1.14,
      "ev_adj_ebitda": null,
-     "adj_margin": 0.031,
+     "adj_margin": 0.083,
      "sbc_pct": 0.02,
      "rev_growth": -0.048
     },
@@ -5143,6 +5196,14 @@
      "adj_margin": 0.067,
      "sbc_pct": 0.015,
      "rev_growth": 0.003
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 1.2,
+     "ev_adj_ebitda": null,
+     "adj_margin": 0.057,
+     "sbc_pct": 0.01,
+     "rev_growth": -0.018
     }
    ],
    "stats": {
@@ -5150,21 +5211,21 @@
      "min": 1.01,
      "p10": 1.07,
      "median": 1.17,
-     "p90": 2.57,
+     "p90": 2.56,
      "max": 3.06,
-     "current": 1.23,
+     "current": 1.2,
      "percentile": 58,
-     "points": 72
+     "points": 73
     },
     "ev_adj_ebitda": {
-     "min": 9.92,
-     "p10": 10.08,
-     "median": 12.92,
-     "p90": 17.02,
-     "max": 17.04,
-     "current": 10.49,
-     "percentile": 33,
-     "points": 9
+     "min": 8.76,
+     "p10": 8.92,
+     "median": 11.04,
+     "p90": 14.33,
+     "max": 14.63,
+     "current": 10.87,
+     "percentile": 47,
+     "points": 15
     }
    }
   },
@@ -5176,9 +5237,9 @@
    "status": "Member",
    "listed": "2021-11-11",
    "exit_month": null,
-   "revenue_usd_m": 156,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 166,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2022-02",
@@ -5635,28 +5696,36 @@
      "adj_margin": 0.229,
      "sbc_pct": 0.178,
      "rev_growth": 0.138
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 2.56,
+     "ev_adj_ebitda": 10.2,
+     "adj_margin": 0.252,
+     "sbc_pct": 0.181,
+     "rev_growth": 0.168
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 0.76,
      "p10": 1.03,
-     "median": 1.96,
-     "p90": 3.86,
+     "median": 1.99,
+     "p90": 3.85,
      "max": 6.04,
-     "current": 2.69,
-     "percentile": 72,
-     "points": 57
+     "current": 2.56,
+     "percentile": 69,
+     "points": 58
     },
     "ev_adj_ebitda": {
      "min": 5.49,
-     "p10": 6.92,
-     "median": 15.68,
-     "p90": 26.41,
+     "p10": 7.03,
+     "median": 14.89,
+     "p90": 26.16,
      "max": 29.9,
-     "current": 11.73,
-     "percentile": 39,
-     "points": 18
+     "current": 10.19,
+     "percentile": 37,
+     "points": 19
     }
    }
   },
@@ -5668,9 +5737,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 5104,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 5181,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -6351,28 +6420,36 @@
      "adj_margin": 0.325,
      "sbc_pct": 0.059,
      "rev_growth": 0.074
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 2.95,
+     "ev_adj_ebitda": 9,
+     "adj_margin": 0.328,
+     "sbc_pct": 0.056,
+     "rev_growth": 0.064
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 2.69,
-     "p10": 3.3,
-     "median": 3.93,
-     "p90": 6.12,
+     "p10": 3.11,
+     "median": 3.92,
+     "p90": 6.11,
      "max": 7.34,
-     "current": 3.43,
-     "percentile": 19,
-     "points": 85
+     "current": 2.95,
+     "percentile": 10,
+     "points": 86
     },
     "ev_adj_ebitda": {
      "min": 8.36,
-     "p10": 10.69,
-     "median": 18.99,
-     "p90": 22.75,
+     "p10": 9.89,
+     "median": 18.91,
+     "p90": 22.74,
      "max": 26.09,
-     "current": 10.53,
-     "percentile": 11,
-     "points": 85
+     "current": 9,
+     "percentile": 7,
+     "points": 86
     }
    }
   },
@@ -6384,9 +6461,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 1708,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 1732,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -7067,28 +7144,36 @@
      "adj_margin": 0.738,
      "sbc_pct": 0.044,
      "rev_growth": 0.069
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 16.49,
+     "ev_adj_ebitda": 22.4,
+     "adj_margin": 0.736,
+     "sbc_pct": 0.044,
+     "rev_growth": 0.065
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 10.88,
-     "p10": 12.26,
-     "median": 15.12,
-     "p90": 18.75,
+     "p10": 12.27,
+     "median": 15.24,
+     "p90": 18.74,
      "max": 20.68,
-     "current": 15.66,
-     "percentile": 58,
-     "points": 85
+     "current": 16.49,
+     "percentile": 65,
+     "points": 86
     },
     "ev_adj_ebitda": {
      "min": 14.65,
-     "p10": 16.59,
-     "median": 20.47,
+     "p10": 16.61,
+     "median": 20.64,
      "p90": 25.73,
      "max": 28.48,
-     "current": 21.21,
-     "percentile": 58,
-     "points": 85
+     "current": 22.4,
+     "percentile": 64,
+     "points": 86
     }
    }
   },
@@ -7100,9 +7185,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 394,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 396,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -7783,18 +7868,26 @@
      "adj_margin": -0.046,
      "sbc_pct": 0.016,
      "rev_growth": 0.042
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 1.1,
+     "ev_adj_ebitda": null,
+     "adj_margin": -0.022,
+     "sbc_pct": 0.015,
+     "rev_growth": 0.029
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 0.82,
      "p10": 1.02,
-     "median": 1.63,
-     "p90": 3.12,
+     "median": 1.54,
+     "p90": 3.11,
      "max": 3.55,
-     "current": 0.94,
-     "percentile": 6,
-     "points": 85
+     "current": 1.1,
+     "percentile": 21,
+     "points": 86
     },
     "ev_adj_ebitda": null
    }
@@ -7807,9 +7900,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 5572,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 5832,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -8490,28 +8583,36 @@
      "adj_margin": 0.187,
      "sbc_pct": 0.106,
      "rev_growth": 0.178
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 4.65,
+     "ev_adj_ebitda": 24.2,
+     "adj_margin": 0.193,
+     "sbc_pct": 0.101,
+     "rev_growth": 0.191
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 1.58,
      "p10": 1.89,
-     "median": 3.98,
-     "p90": 28.16,
+     "median": 4.01,
+     "p90": 28.03,
      "max": 35.03,
-     "current": 5.35,
-     "percentile": 59,
-     "points": 85
+     "current": 4.65,
+     "percentile": 55,
+     "points": 86
     },
     "ev_adj_ebitda": {
      "min": 15.91,
-     "p10": 17.38,
-     "median": 21.97,
-     "p90": 29.37,
+     "p10": 17.41,
+     "median": 21.98,
+     "p90": 29.3,
      "max": 41.59,
-     "current": 28.68,
-     "percentile": 86,
-     "points": 21
+     "current": 24.15,
+     "percentile": 73,
+     "points": 22
     }
    }
   },
@@ -8523,9 +8624,9 @@
    "status": "Member",
    "listed": null,
    "exit_month": null,
-   "revenue_usd_m": 828,
-   "revenue_month": "2026-10",
-   "revenue_quarter": "2026-06-30",
+   "revenue_usd_m": 870,
+   "revenue_month": "2026-11",
+   "revenue_quarter": "2026-09-30",
    "series": [
     {
      "month": "2019-10",
@@ -9206,28 +9307,36 @@
      "adj_margin": 0.121,
      "sbc_pct": 0.063,
      "rev_growth": 0.092
+    },
+    {
+     "month": "2026-11",
+     "ev_rev": 1.59,
+     "ev_adj_ebitda": 12.8,
+     "adj_margin": 0.125,
+     "sbc_pct": 0.061,
+     "rev_growth": 0.151
     }
    ],
    "stats": {
     "ev_rev": {
      "min": 0.72,
      "p10": 0.85,
-     "median": 1.45,
-     "p90": 10.66,
+     "median": 1.51,
+     "p90": 10.53,
      "max": 15.56,
-     "current": 2.03,
-     "percentile": 62,
-     "points": 85
+     "current": 1.59,
+     "percentile": 52,
+     "points": 86
     },
     "ev_adj_ebitda": {
      "min": 6.42,
-     "p10": 6.77,
-     "median": 7.82,
-     "p90": 19.93,
+     "p10": 6.79,
+     "median": 7.96,
+     "p90": 19.53,
      "max": 22.44,
-     "current": 16.81,
-     "percentile": 83,
-     "points": 24
+     "current": 12.8,
+     "percentile": 72,
+     "points": 25
     }
    }
   },
@@ -9390,96 +9499,96 @@
     {
      "month": "2023-02",
      "ev_rev": 4.07,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.09,
+     "ev_adj_ebitda": 23.9,
+     "adj_margin": 0.17,
      "sbc_pct": 0.118,
      "rev_growth": 0.106
     },
     {
      "month": "2023-03",
      "ev_rev": 5.4,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.09,
+     "ev_adj_ebitda": 31.7,
+     "adj_margin": 0.17,
      "sbc_pct": 0.118,
      "rev_growth": 0.106
     },
     {
      "month": "2023-04",
      "ev_rev": 5.29,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.09,
+     "ev_adj_ebitda": 31.1,
+     "adj_margin": 0.17,
      "sbc_pct": 0.118,
      "rev_growth": 0.106
     },
     {
      "month": "2023-05",
      "ev_rev": 4.72,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.049,
+     "ev_adj_ebitda": 23.3,
+     "adj_margin": 0.202,
      "sbc_pct": 0.112,
      "rev_growth": 0.103
     },
     {
      "month": "2023-06",
      "ev_rev": 5.04,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.049,
+     "ev_adj_ebitda": 24.9,
+     "adj_margin": 0.202,
      "sbc_pct": 0.112,
      "rev_growth": 0.103
     },
     {
      "month": "2023-07",
      "ev_rev": 5.28,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.049,
+     "ev_adj_ebitda": 26.1,
+     "adj_margin": 0.202,
      "sbc_pct": 0.112,
      "rev_growth": 0.103
     },
     {
      "month": "2023-08",
      "ev_rev": 4.62,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.015,
+     "ev_adj_ebitda": 20.4,
+     "adj_margin": 0.227,
      "sbc_pct": 0.111,
      "rev_growth": 0.123
     },
     {
      "month": "2023-09",
      "ev_rev": 4.45,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.015,
+     "ev_adj_ebitda": 19.6,
+     "adj_margin": 0.227,
      "sbc_pct": 0.111,
      "rev_growth": 0.123
     },
     {
      "month": "2023-10",
      "ev_rev": 4.36,
-     "ev_adj_ebitda": null,
-     "adj_margin": -0.015,
+     "ev_adj_ebitda": 19.3,
+     "adj_margin": 0.227,
      "sbc_pct": 0.111,
      "rev_growth": 0.123
     },
     {
      "month": "2023-11",
      "ev_rev": 4.3,
-     "ev_adj_ebitda": null,
-     "adj_margin": 0.009,
+     "ev_adj_ebitda": 17.8,
+     "adj_margin": 0.241,
      "sbc_pct": 0.111,
      "rev_growth": 0.148
     },
     {
      "month": "2023-12",
      "ev_rev": 4.99,
-     "ev_adj_ebitda": null,
-     "adj_margin": 0.009,
+     "ev_adj_ebitda": 20.7,
+     "adj_margin": 0.241,
      "sbc_pct": 0.111,
      "rev_growth": 0.148
     },
     {
      "month": "2024-01",
      "ev_rev": 4.71,
-     "ev_adj_ebitda": null,
-     "adj_margin": 0.009,
+     "ev_adj_ebitda": 19.6,
+     "adj_margin": 0.241,
      "sbc_pct": 0.111,
      "rev_growth": 0.148
     },
@@ -9520,14 +9629,14 @@
      "points": 33
     },
     "ev_adj_ebitda": {
-     "min": 20.48,
-     "p10": 22.3,
-     "median": 36.59,
-     "p90": 70.37,
+     "min": 17.83,
+     "p10": 19.76,
+     "median": 29.15,
+     "p90": 62.06,
      "max": 80.38,
      "current": 21.39,
-     "percentile": 10,
-     "points": 21
+     "percentile": 24,
+     "points": 33
     }
    }
   },
@@ -9578,72 +9687,72 @@
     {
      "month": "2020-02",
      "ev_rev": 1.9,
-     "ev_adj_ebitda": 6.7,
-     "adj_margin": 0.283,
+     "ev_adj_ebitda": 6.5,
+     "adj_margin": 0.294,
      "sbc_pct": 0.032,
      "rev_growth": -0.028
     },
     {
      "month": "2020-03",
      "ev_rev": 1.66,
-     "ev_adj_ebitda": 5.9,
-     "adj_margin": 0.283,
+     "ev_adj_ebitda": 5.7,
+     "adj_margin": 0.294,
      "sbc_pct": 0.032,
      "rev_growth": -0.028
     },
     {
      "month": "2020-04",
      "ev_rev": 1.75,
-     "ev_adj_ebitda": 6.2,
-     "adj_margin": 0.283,
+     "ev_adj_ebitda": 5.9,
+     "adj_margin": 0.294,
      "sbc_pct": 0.032,
      "rev_growth": -0.028
     },
     {
      "month": "2020-05",
      "ev_rev": 1.87,
-     "ev_adj_ebitda": 6.7,
-     "adj_margin": 0.28,
+     "ev_adj_ebitda": 6.4,
+     "adj_margin": 0.291,
      "sbc_pct": 0.033,
      "rev_growth": -0.026
     },
     {
      "month": "2020-06",
      "ev_rev": 1.92,
-     "ev_adj_ebitda": 6.9,
-     "adj_margin": 0.28,
+     "ev_adj_ebitda": 6.6,
+     "adj_margin": 0.291,
      "sbc_pct": 0.033,
      "rev_growth": -0.026
     },
     {
      "month": "2020-07",
      "ev_rev": 2.13,
-     "ev_adj_ebitda": 7.6,
-     "adj_margin": 0.28,
+     "ev_adj_ebitda": 7.3,
+     "adj_margin": 0.291,
      "sbc_pct": 0.033,
      "rev_growth": -0.026
     },
     {
      "month": "2020-08",
      "ev_rev": 2.2,
-     "ev_adj_ebitda": 7.2,
-     "adj_margin": 0.306,
+     "ev_adj_ebitda": 6.9,
+     "adj_margin": 0.318,
      "sbc_pct": 0.033,
      "rev_growth": -0.022
     },
     {
      "month": "2020-09",
      "ev_rev": 2.1,
-     "ev_adj_ebitda": 6.9,
-     "adj_margin": 0.306,
+     "ev_adj_ebitda": 6.6,
+     "adj_margin": 0.318,
      "sbc_pct": 0.033,
      "rev_growth": -0.022
     },
     {
      "month": "2020-10",
      "ev_rev": 2.11,
-     "ev_adj_ebitda": 6.9,
-     "adj_margin": 0.306,
+     "ev_adj_ebitda": 6.7,
+     "adj_margin": 0.318,
      "sbc_pct": 0.033,
      "rev_growth": -0.022
     }
@@ -9660,12 +9769,12 @@
      "points": 13
     },
     "ev_adj_ebitda": {
-     "min": 5.88,
-     "p10": 6.28,
-     "median": 6.9,
+     "min": 5.66,
+     "p10": 6.04,
+     "median": 6.66,
      "p90": 7.87,
      "max": 7.94,
-     "current": 6.9,
+     "current": 6.66,
      "percentile": 54,
      "points": 13
     }
@@ -10751,8 +10860,8 @@
    "price_per_share": 9.5,
    "ev_m": 2832,
    "ev_rev": 2.57,
-   "ev_adj_ebitda": 8.5,
-   "adj_margin": 0.304,
+   "ev_adj_ebitda": 8.2,
+   "adj_margin": 0.315,
    "rev_growth": -0.015,
    "index_median_ev_rev": 4.81,
    "own_ev_rev_month_before": 2.11
@@ -10792,7 +10901,7 @@
    "own_ev_rev_month_before": 0.48
   }
  ],
- "published": "2026-11-14",
+ "published": "2026-12-05",
  "transactions": [
   {
    "target": "2600Hz",
